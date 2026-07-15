@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+새 텍스트 문서.txt
+
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
